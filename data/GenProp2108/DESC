@@ -1,0 +1,41 @@
+AC  GenProp2108
+DE  TAH18-DRE2 complex
+TP  COMPLEX
+AU  Complex Portal, Chuguransky S
+TH  1
+RN  [1]
+RM  18625724
+RT   Dre2, a conserved eukaryotic Fe/S cluster protein, functions in cytosolic
+RT  Fe/S protein biogenesis.
+RA  Zhang Y, Lyver ER, Nakamaru-Ogiso E, Yoon H, Amutha B, Lee DW, Bi E,
+RA  Ohnishi T, Daldal F, Pain D, Dancis A.
+RL  Mol Cell Biol. 2008 Sep;28(18):5569-82.
+RN  [2]
+RM  21902732
+RT  Interaction between the reductase Tah18 and highly conserved Fe-S
+RT  containing Dre2 C-terminus is essential for yeast viability.
+RA  Soler N, Delagoutte E, Miron S, Facca C, Baïlle D, d'Autreaux B,
+RA  Craescu G, Frapart YM, Mansuy D, Baldacci G, Huang ME, Vernis L.
+RL  Mol Microbiol. 2011 Oct;82(1):54-67.
+DR  Complex Portal; CPX-386;
+CC  Protein complex that supplies reducing equivalents to the early steps of the
+CC  cytosolic Fe-S assembly (CIA) pathway and also functions in ribonucleotide
+CC  reductase cluster assembly, potentially also supplying reducing equivalents
+CC  to the di-iron cluster. Electrons from NADPH are transferred via FAD and
+CC  FMN, the two flavin cofactors in TAH18, to the Fe-S cluster(s) in DRE2,
+CC  which subsequently deliver the electrons to proteins in the CIA pathway and
+CC  RNR2.
+**  Draft generated from Complex Portal CPX-386 (S. cerevisiae) against InterPro
+**  110.0. Orthologous complexes: CPX-26562 (human). Evidence is the most
+**  specific InterPro family entry for each subunit.
+--
+SN  1
+ID  Fe-S cluster assembly protein DRE2
+RQ  1
+EV  IPR007785; MF_03115; sufficient;
+--
+SN  2
+ID  NADPH-dependent diflavin oxidoreductase 1
+RQ  1
+EV  IPR028879; MF_03178; sufficient;
+//
