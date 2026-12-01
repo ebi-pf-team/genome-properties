@@ -195,4 +195,9 @@ SN  38
 ID  Accessory Sec system, Actinobacterial type
 RQ  0
 EV  GenProp1010;
+--
+SN  38
+ID  Type IX secretion system (T9SS)
+RQ  0
+EV  GenProp2102;
 //
