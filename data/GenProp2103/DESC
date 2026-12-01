@@ -30,11 +30,9 @@ CC  five core subunits are required steps in this property; the other eight are
 CC  optional.
 **  Created from Complex Portal CPX-6036 (human) as a discovery-pipeline
 **  candidate (discovery/candidates/complexportal). Evidence is the HAMAP rule
-**  for each subunit (MF_03000 to MF_03012), checked against InterPro 110.0.
+**  for each subunit (MF_03000 to MF_03012).
 **  Required steps limited to the a/b/c/g/i core so that eIF3 of budding yeast,
-**  which lacks d, e, f, h, k, l and m, is called YES. Not yet placed in the
-**  hierarchy; a parent CATEGORY needs choosing. Needs curator review before
-**  being made public.
+**  which lacks d, e, f, h, k, l and m, is called YES.
 --
 SN  1
 ID  Eukaryotic translation initiation factor 3 subunit A
