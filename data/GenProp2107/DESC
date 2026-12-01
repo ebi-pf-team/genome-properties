@@ -1,0 +1,37 @@
+AC  GenProp2107
+DE  CFD1-NBP35 Fe-S cluster assembly complex
+TP  COMPLEX
+AU  Complex Portal, Chuguransky S
+TH  1
+RN  [1]
+RM  26195633
+RT  The Yeast Nbp35-Cfd1 Cytosolic Iron-Sulfur Cluster Scaffold Is an ATPase.
+RA  Camire EJ, Grossman JD, Thole GJ, Fleischman NM, Perlstein DL.
+RL  J Biol Chem. 2015 Sep 25;290(39):23793-802.
+RN  [2]
+RM  17401378
+RT  The Cfd1-Nbp35 complex acts as a scaffold for iron-sulfur protein
+RT  assembly in the yeast cytosol.
+RA  Netz DJ, Pierik AJ, Stümpfig M, Mühlenhoff U, Lill R.
+RL  Nat Chem Biol. 2007 May;3(5):278-86.
+DR  Complex Portal; CPX-385;
+CC  Scaffold complex that assembles nascent FeS clusters as part of the iron-
+CC  sulfur cluster (ISC) assembly system, for transfer to FeS-requiring enzymes.
+CC  NBP35 appears to bind the major portion of FeS clusters in the complex
+CC  whereas CFD1 enhances this binding and drives the release of FeS to target
+CC  apo-FeS proteins. The complex appears to have low level ATPase activity.
+**  Draft generated from Complex Portal CPX-385 (S. cerevisiae) against InterPro
+**  110.0. Orthologous complexes: CPX-2823 (human). Evidence is the most
+**  specific InterPro family entry for each subunit.
+--
+SN  1
+ID  Cytosolic Fe-S cluster assembly factor CFD1
+RQ  1
+EV  IPR028600; MF_03039; sufficient;
+--
+SN  2
+ID  Cytosolic Fe-S cluster assembly factor NBP35
+RQ  1
+EV  IPR028601; MF_03038; sufficient;
+//
+
