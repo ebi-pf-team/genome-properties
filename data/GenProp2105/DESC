@@ -1,0 +1,38 @@
+AC  GenProp2105
+DE  ATG2-ATG18 complex
+TP  COMPLEX
+AU  Complex Portal
+TH  1
+RN  [1]
+RM  25747593
+RT   Mechanisms of Autophagy.
+RA  Noda NN, Inagaki F.
+RL  Annu Rev Biophys. 2015:44:101-22.
+RN  [2]
+RM  21801009
+RT  The role of Atg proteins in autophagosome formation.
+RA  Mizushima N, Yoshimori T, Ohsumi Y.
+RL  Annu Rev Cell Dev Biol. 2011:27:107-32.
+DR  Complex Portal; CPX-361;
+CC  Essential for autophagy during nutrient deprivation, a catabolic process
+CC  that sequesters undesired cellular material into autophagosomes for delivery
+CC  to lysosomes for degradation. Contributes to nutrition homeostasis and
+CC  damage control in eukaryotic cells. Functions at a late step of
+CC  autophagosome formation for efficient completion of sequestration, probably
+CC  through facilitating recruitment of ATG8-phosphatidylethanolamine (PE) to
+CC  the preautophagosomal structure (PAS) and/or its protection from
+CC  deconjugation by ATG4.
+**  Draft generated from Complex Portal CPX-361 (S. cerevisiae) against InterPro
+**  110.0. Orthologous complexes: CPX-3823 (C. elegans). Evidence is the most
+**  specific InterPro family entry for each subunit.
+--
+SN  1
+ID  Autophagy-related protein 18
+RQ  1
+EV  IPR048720; PTHR11227; sufficient;
+--
+SN  2
+ID  Autophagy-related protein 2
+RQ  1
+EV  IPR026849; PTHR13190; sufficient;
+//
