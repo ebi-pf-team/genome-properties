@@ -1,1 +1,41 @@
+AC  GenProp2104
+DE  BZIP transcription factor complex, CEBPA-DDIT3
+TP  COMPLEX
+AU  Complex Portal, Chuguransky S
+TH  1
+RN  [1]
+RM  23850759
+RT   ER stress-induced cell death mechanisms
+RA   Sano R, Reed JC.
+RL   Biochim Biophys Acta. 2013 Dec;1833(12):3460-3470.
+RN  [2]
+RM  8657121
+RT   Stress-induced binding of the transcriptional factor CHOP to a novel
+RT   DNA control element.
+RA  Ubeda M, Wang XZ , Zinszner H , Wu I , Habener JF , Ron D.
+RL   Mol Cell Biol 1996. Apr;16(4):1479-89.
+DR  Complex Portal; CPX-69;
+CC  Transcription factor complex which binds to a specific DNA consensus
+CC  sequence to regulate transcription. The DNA recognition sequence depends on
+CC  the composition of the bZIP dimer with the complex either binding to the
+CC  preferred region of one of the partners or to a novel bZIP cognate site.
+CC  DDIT3 binding to CEBPA inhibits CEBPA homodimerisation and therefore
+CC  activation of transcription of CEBPA-specific genes. Induced in response to
+CC  ER stress, nutrient deprivation and certain toxins. Induces cell cycle
+CC  arrest and apoptosis in response to ER stress.
+**  Draft generated from Complex Portal CPX-69 (human) against InterPro 110.0.
+**  Orthologous complexes: CPX-70 (human), CPX-65 (mouse), CPX-66 (mouse),
+**  CPX-60 (rat), CPX-62 (rat). Evidence is the most specific InterPro family
+**  entry for each subunit.
+--
+SN  1
+ID  DNA damage-inducible transcript 3 protein
+RQ  1
+EV  IPR016670; PIRSF016571; sufficient;
+--
+SN  2
+ID  CCAAT/enhancer-binding protein alpha
+RQ  1
+EV  IPR016468; PIRSF005879; sufficient;
+//
 
