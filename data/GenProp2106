@@ -1,0 +1,49 @@
+AC  GenProp2106
+DE  Interleukin-12 complex
+TP  COMPLEX
+AU  Complex Portal, Chuguransky S
+TH  1
+RN  [1]
+RM  25516297
+RT  IL12Rbeta1: the cytokine receptor that we used to know.
+RA  Robinson RT, Robinson RT.
+RL  Cytokine. 2015 Feb;71(2):348-59.
+RN  [2]
+RM  19088061
+RN  [3]
+RM  11114383
+RT  Novel p19 protein engages IL-12p40 to form a cytokine,
+RT  IL-23, with biological activities RT  similar as well as distinct from IL-12.
+RA  Oppmann B, Lesley R, Blom B, Timans JC, Xu Y, Hunte B, Vega F, Yu N, Wang J,
+RA  Singh K, Zonin F, Vaisberg E, Churakova T, Liu M, Gorman D, Wagner J,
+RA  Zurawski S, Liu Y, Abrams JS, Moore KW, Rennick D, de Waal-Malefyt R,
+RA  Hannum C, Bazan JF, Kastelein RA.
+RL  Immunity. 2000 Nov;13(5):715-25.
+DR  Complex Portal; CPX-381;
+CC  Cytokine complex that activates and stimulates proliferation of a wide range
+CC  of lymphocytes, in particular natural killer cells and T helper 1 (Th1)
+CC  cells, upon binding to its receptor subunits IL12RB1 and IL12RB2.
+CC  Formation of the ligand-receptor complex (CPX-382) initiates the
+CC  JAK-STAT signalling pathway which ultimately activates transcription of
+CC  interferon (IFN)-gamma which, in turn, stimulates production of IL12 leading
+CC  to a positive regulation loop. Produced by antigen-presenting cells in
+CC  response to Interleukin-18 and/or the related Interleukin-23.
+CC  Anti-inflammatory agent that counteracts Interleukin-23 and inhibits
+CC  Interleukin-17 secretion by activated T cells. Mutations in IL12B can lead
+CC  to mycobacterial diseases of varying severity, primarily bacillus Calmette-
+CC  Guerin and Salmonella infections.
+**  Draft generated from Complex Portal CPX-381 (human) against InterPro 110.0.
+**  Orthologous complexes: CPX-387 (mouse). Evidence is the most specific
+**  InterPro family entry for each subunit.
+--
+SN  1
+ID  Interleukin-12 subunit alpha
+RQ  1
+EV  IPR004281; PF03039; sufficient;
+--
+SN  2
+ID  Interleukin-12 subunit beta
+RQ  1
+EV  IPR015528; PIRSF038007; sufficient;
+//
+
