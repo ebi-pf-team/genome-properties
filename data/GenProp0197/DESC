@@ -89,4 +89,9 @@ SN  17
 ID  mTORC1 pathway
 RQ  0
 EV  GenProp2035;
+--
+SN  18
+ID  Eukaryotic translation initiation factor 3 complex
+RQ  0
+EV  GenProp2103;
 //
