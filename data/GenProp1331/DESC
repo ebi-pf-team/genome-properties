@@ -15,7 +15,7 @@ ID  5-Methyl-phenazine-1-carboxylate N-methyltransferase
 DN  5-Methyl-phenazine-1-carboxylate N-methyltransferase (EC 2.1.1.327)
 RQ  1
 EV  IPR001077; PF00891; sufficient;
-EV  IPR031725; PF16864; sufficient;
+EV  IPR012967; PF08100; sufficient;
 --
 SN  2
 ID  5-Methylphenazine-1-carboxylate 1-monooxygenase
