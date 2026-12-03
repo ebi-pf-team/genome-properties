@@ -127,7 +127,7 @@ SN  12
 ID  Proteasome subunit beta type-11
 DN  Proteasome subunit beta type 11 (EC 3.4.25.1)
 RQ  1
-EV  IPR034385; PTHR11599:SF48; sufficient;
+EV  IPR065444; cd03761; sufficient;
 TG  GO:0000502;
 TG  GO:0043161;
 --
@@ -135,7 +135,7 @@ SN  13
 ID  Proteasome subunit beta type-9
 DN  Proteasome subunit beta type-9 (EC 3.4.25.1)
 RQ  1
-EV  IPR034383; PTHR11599:SF50; sufficient;
+EV  IPR000243; PR00141; sufficient;
 TG  GO:0000502;
 TG  GO:0043161;
 --
@@ -143,7 +143,7 @@ SN  14
 ID  Proteasome subunit beta type-10
 DN  Proteasome subunit beta type 10 (EC 3.4.25.1)
 RQ  1
-EV  IPR034384; PTHR11599:SF41; sufficient;
+EV  IPR000243; PR00141; sufficient;
 TG  GO:0000502;
 TG  GO:0043161;
 //
