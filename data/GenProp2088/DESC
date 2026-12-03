@@ -114,29 +114,33 @@ SN  5
 ID  Phosphatidylinositol 3-kinase regulatory subunit (PIK3R1)
 DN  PI3K p85/p55 subunit
 RQ  1
-EV  IPR001720; PTHR10155; sufficient;
+EV  IPR035591; cd11910; sufficient;
+EV  IPR000198; PF00620; sufficient;
+EV  IPR035022; cd09942; sufficient;
+EV  IPR032498; PF16454; sufficient;
+EV  IPR035020; cd09930; sufficient;
 TG  GO:0001784;
 --
 SN  6
 ID  3-phosphoinositide-dependent protein kinase 1 (PDPK1)
 DN  PDPK1 family (EC 2.7.11.1)
 RQ  1
-EV  IPR039046; PTHR24356:SF163; sufficient;
+EV  IPR039046; cd05581; sufficient;
 TG  GO:0004674;
 --
 SN  7
 ID  RAC-gamma serine/threonine-protein kinase (AKT1)
 DN  Serine/threonine-protein kinase RAC (EC 2.7.11.1)
 RQ  1
-EV  IPR039027; PTHR24356:SF176; sufficient;
-EV  IPR039029; PTHR24356:SF190; sufficient;
+EV  IPR039026; cd01241; sufficient;
+EV  IPR034676; cd05594; sufficient;
 TG  GO:0004674;
 --
 SN  8
 ID  Glycogen synthase kinase-3 beta (GSK3B)
 DN  Glycogen synthase kinase-3 beta (EC 2.7.11.26)
 RQ  1
-EV  IPR033573; PTHR24057:SF8; sufficient;
+EV  IPR050591; PTHR24057; sufficient;
 TG  GO:0004674;
 --
 SN  9
