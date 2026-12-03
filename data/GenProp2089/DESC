@@ -121,7 +121,7 @@ SN  7
 ID  cAMP-dependent protein kinase catalytic subunit alpha
 DN  cAMP-dependent protein kinase catalytic subunit alpha (EC 2.7.11.11)
 RQ  1
-EV  IPR039035; PTHR24353:SF82; sufficient;
+EV  IPR044109; cd14209; sufficient;
 TG  GO:0004674;
 --
 SN  8
@@ -143,7 +143,7 @@ SN  10
 ID  Calmodulin 
 DN  Calmodulin
 RQ  1
-EV  IPR039030; PTHR23050:SF311; sufficient;
+EV  IPR050230; PTHR23048; sufficient;
 TG  GO:0005964;
 --
 SN  11
