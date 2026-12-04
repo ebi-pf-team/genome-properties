@@ -39,7 +39,7 @@ SN  1
 ID  Pituitary adenylate cyclase-activating polypeptide
 DN  Pituitary adenylate cyclase-activating polypeptide (PACAP)
 RQ  1
-EV  IPR039080; PTHR11213:SF1; sufficient;
+EV  IPR046963; PTHR11213; sufficient;
 TG  GO:0005184;
 --
 SN  2
@@ -47,7 +47,6 @@ ID  Pituitary adenylate cyclase-activating polypeptide type I receptor
 DN  GPCR, family 2, pituitary adenylate cyclase activating polypeptide type 1 receptor (PACAPR)
 RQ  1
 EV  IPR002285; PR01156; sufficient;
-EV  IPR002285; PTHR12011:SF228; sufficient;
 TG  GO:0007166;
 --
 SN  3
@@ -56,6 +55,7 @@ DN  Guanine nucleotide binding protein (G-protein), alpha subunit (GNA)
 RQ  1
 EV  IPR001019; PF00503; sufficient;
 EV  IPR001019; PR00318; sufficient;
+EV  IPR001019; PS51882; sufficient;
 EV  IPR001019; PTHR10218; sufficient;
 EV  IPR001019; SM00275; sufficient;
 EV  IPR001019; cd00066; sufficient;
