@@ -36,7 +36,8 @@ SN  1
 ID  Vesicle-associated membrane protein 2
 DN  Vesicle-associated membrane protein 2 (VAMP2)
 RQ  1
-EV  IPR028717; PTHR21136:SF91; sufficient;
+EV  IPR016444; PIRSF005409; sufficient;
+EV  IPR016444; PTHR45701; sufficient;
 TG  GO:0006887;
 TG  GO:0019905;
 --
