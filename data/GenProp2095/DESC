@@ -58,9 +58,7 @@ SN  5
 ID  cAMP-dependent protein kinase catalytic subunits
 DN  cAMP-dependent protein kinase catalytic subunits (PRKACA, PRKACB, PRKACG) (EC 2.7.11.11)
 RQ  1
-EV  IPR039035; PTHR24353:SF82; sufficient;
-EV  IPR039083; PTHR24353:SF116; sufficient;
-EV  IPR039084; PTHR24353:SF113; sufficient;
+EV  IPR044109; cd14209; sufficient;
 TG  GO:0004674;
 TG  GO:0004691;
 --
@@ -82,7 +80,9 @@ SN  8
 ID  Calcium/calmodulin-dependent protein kinase type II
 DN  Calcium/calmodulin-dependent protein kinase type II (CAMK2A, CAMK2B, CAMK2D, CAMK2G)
 RQ  1
-EV  IPR039071; PTHR43940; sufficient;
+EV  IPR000719; PF00069; sufficient;
+EV  IPR000719; PS50011; sufficient;
+EV  IPR013543; PF08332; sufficient;
 TG  GO:0004683;
 --
 SN  9
