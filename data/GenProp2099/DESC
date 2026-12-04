@@ -55,7 +55,7 @@ TG  GO:0055056;
 SN  2
 ID  Glucokinase
 DN  Glucokinase, chordate (GCK) (EC 2.7.1.2)
-EV  IPR039073; PTHR19443:SF3; sufficient;
+EV  IPR001312; PTHR19443; sufficient;
 TG  GO:0004340;
 --
 SN  3
