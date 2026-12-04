@@ -77,7 +77,8 @@ TG  GO:0005220;
 SN  6
 ID  Calcium/calmodulin-dependent protein kinase type II
 DN  Calcium/calmodulin-dependent protein kinase type II (CAMK2A, CAMK2B, CAMK2D, CAMK2G)
-EV  IPR039071; PTHR43940; sufficient;
+EV  IPR016444; PTHR45701; sufficient;
+EV  IPR016444; PIRSF005409; sufficient;
 TG  GO:0004683;
 --
 SN  7
