@@ -45,7 +45,7 @@ SN  2
 ID  Syntaxin-1A
 DN  Syntaxin 1A
 RQ  1
-EV  IPR028669; PTHR19957:SF84; sufficient;
+EV  IPR045242; PTHR19957; sufficient;
 TG  GO:0031629;
 TG  GO:0045921;
 --
